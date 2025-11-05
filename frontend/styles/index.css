@@ -41,7 +41,20 @@ body {
     gap:10px;
 }
 
+.hero-middle-section{
+    flex-direction: column;
+    align-items: center;
+    gap:1vh;
+}
 .hero-img{
     padding: 10px;
     width:30vh
+}
+
+.hero-text{
+    text-align:center;
+}
+
+.download{
+    height: 5vh;
 }
