@@ -12,6 +12,8 @@
     />
     <title>Solitaire Relax</title>
     <link rel="icon" type="image/x-icon" href="../assets/logo.png" />
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="../scripts/leaderboards.js"></script>
   </head>
   <body>
     <div class="nav-container">
@@ -56,7 +58,7 @@
       </div>
       <img class="hero-img" src="../assets/hero-pic-2.jpg" />
     </div>
-    <hr />
+    <hr class="line" />
     <div class="tutorial-container">
       <div class="tutorial-left">
         <p>How to play?</p>
@@ -94,11 +96,12 @@
         </video>
       </div>
     </div>
-    <hr />
+    <hr class="line" />
     <div class="scores-container">
+      <p class = "scores-text"> &#127942 Solitaire's Top 5 &#127942 </p>
       <table id="scores-index" class="scores"></table>
     </div>
-    <hr />
+    <hr class="line" />
     <div class="footer">
       <p class="follow-us">Follow us!</p>
       <div class="socials-container">

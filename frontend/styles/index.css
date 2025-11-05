@@ -7,7 +7,7 @@ div {
   display: flex;
 }
 
-body {
+html {
   background-image: url("../assets/background.jpg");
   font-family: "Outfit", sans-serif;
   font-optical-sizing: auto;
@@ -49,6 +49,7 @@ body {
   align-items: center;
   color: white;
   gap: 10px;
+
 }
 
 .hero-middle-section {
@@ -121,9 +122,14 @@ video {
 
 /* Leaderboards */
 
+.scores-text {
+  align-self: center;
+}
+
 .scores-container {
   justify-content: center;
-  margin-top: 2vh;
+  flex-direction: column;
+  margin: 2vh;
 }
 
 #scores,td,th {
