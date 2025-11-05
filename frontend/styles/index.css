@@ -17,6 +17,11 @@ body {
   color: white;
 }
 
+.main {
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
 /* Nav Bar */
 .logo-container {
   align-items: center;
@@ -70,7 +75,10 @@ body {
 }
 
 /* Tutorial */
-
+.tutorial-container {
+  margin-top: 2vw;
+  margin-bottom: 2vw;
+}
 .tutorial-text {
   text-wrap: balance;
 }
@@ -93,7 +101,7 @@ video {
 /* Footer */
 
 .footer {
-    margin-top: 1vw;
+    margin-top: 2vw;
     flex-direction: column;
     gap: 1vw;
     margin-left: 1vw;
@@ -109,4 +117,17 @@ video {
 }
 .socials-container {
     gap: 1vw;
+}
+
+/* Leaderboards */
+
+.scores-container {
+  justify-content: center;
+  margin-top: 2vh;
+}
+
+#scores,td,th {
+  border: 2px solid white;
+  text-align: center;
+  padding: 0.3vw;
 }
