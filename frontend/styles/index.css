@@ -38,6 +38,7 @@ body {
   object-fit: cover;
   height: 5vh;
 }
+
 /* Hero Section */
 .hero-section {
   align-items: center;
@@ -63,6 +64,13 @@ body {
   height: 5vh;
 }
 
+.download-btn-container
+{
+    gap: 2vw;
+}
+
+/* Tutorial */
+
 .tutorial-text {
   text-wrap: balance;
 }
@@ -80,4 +88,25 @@ body {
 }
 video {
   width: 100%;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 1vw;
+    flex-direction: column;
+    gap: 1vw;
+    margin-left: 1vw;
+    margin-bottom: 1vw;
+}
+
+.socials {
+    width: 6vw;
+}
+
+.follow-us {
+    gap:1vw;
+}
+.socials-container {
+    gap: 1vw;
 }
