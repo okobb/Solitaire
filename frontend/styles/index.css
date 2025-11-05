@@ -1,60 +1,83 @@
 * {
-    padding : 0;
-    margin : 0;
+  padding: 0;
+  margin: 0;
 }
 
 div {
-    display: flex;
+  display: flex;
 }
 
 body {
-    font-family: "Outfit", sans-serif;
-    font-optical-sizing: auto;
-    font-weight: 400;
-    font-style: normal;
+  background-image: url("../assets/background.jpg");
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  width: 100vw;
+  color: white;
 }
+
+/* Nav Bar */
 .logo-container {
-    align-items: center;
+  align-items: center;
 }
 .nav-container {
-    justify-content: space-around;
-    border: 0.5rem solid #126e02;
-    padding:  10px;
-    background-color: #126e02 ;
+  justify-content: space-around;
+  border: 0.5rem solid #126e02;
+  padding: 10px;
+  background-color: #126e02;
 }
 
 .link-container {
-    justify-content: space-evenly;
-    width: 40vw;
-    align-items: center;
+  justify-content: space-evenly;
+  width: 40vw;
+  align-items: center;
 }
 
 .logo {
-    object-fit: cover;
-    height:5vh;
+  object-fit: cover;
+  height: 5vh;
 }
-
+/* Hero Section */
 .hero-section {
-    background-image: url("../assets/background.jpg");
-    align-items: center;
-    color: white;
-    gap:10px;
+  align-items: center;
+  color: white;
+  gap: 10px;
 }
 
-.hero-middle-section{
-    flex-direction: column;
-    align-items: center;
-    gap:1vh;
+.hero-middle-section {
+  flex-direction: column;
+  align-items: center;
+  gap: 1vh;
 }
-.hero-img{
-    padding: 10px;
-    width:30vh
-}
-
-.hero-text{
-    text-align:center;
+.hero-img {
+  padding: 10px;
+  width: 30vh;
 }
 
-.download{
-    height: 5vh;
+.hero-text {
+  text-align: center;
+}
+
+.download {
+  height: 5vh;
+}
+
+.tutorial-text {
+  text-wrap: balance;
+}
+
+.tutorial-left {
+  padding-left: 1vw;
+  padding-right: 1vw;
+  flex-direction: column;
+  justify-content: center;
+  width: 100vw;
+}
+.video {
+  padding-left: 1vw;
+  padding-right: 1vw;
+}
+video {
+  width: 100%;
 }
