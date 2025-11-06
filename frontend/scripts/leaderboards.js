@@ -1,35 +1,22 @@
+const BASE_URL = "http://localhost/Solitaire/";
 
-document.addEventListener("DOMContentLoaded", () => {
-  let scores_leaderboards = [];
-  axios
-    .get("http://localhost/Solitaire/backend/get_scores.php")
-    .then(function (response) {
-      scores_leaderboards = response.data;
-      showData(scores_leaderboards);
-
-    })
-    .catch(function (error) {
-      console.log(error);
-    })
-    .finally(function () {
-      console.log("hi");
-    });
-
-    let scores_index = [];
-  axios
-    .get("http://localhost/Solitaire/backend/get_scores.php")
-    .then(function (response) {
-      scores_index = response.data;
-      showTopFive(scores_index);
-
-    })
-    .catch(function (error) {
-      console.log(error);
-    })
-    .finally(function () {
-      console.log("hi");
-    });
-});
+getData()
+async function getData() {
+  try {
+    const url = BASE_URL + "backend/get_scores.php";
+    const response = await axios.get(url);
+    const success = response.data.success;
+    const data = response.data.data;
+    console.log(success)
+    if(success)
+    {
+      showData(data);
+    }
+  }
+  catch {
+        console.log("error");
+  }
+}
 
 
 function showData(scores) {
@@ -39,8 +26,9 @@ function showData(scores) {
 
   scores.forEach(score => {
     res += `<tr><td> ${score.name}  </td>`; 
+    const dur = `${Math.floor(score.duration/60)}:${score.duration%60}`
     res += `<td> ${score.score}  </td>`; 
-    res += `<td> ${score.duration}  </td></tr>`; 
+    res += `<td> ${dur}  </td></tr>`; 
 
   });
 
