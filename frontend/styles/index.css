@@ -13,7 +13,7 @@ html {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  width: 100vw;
+  width: 99vw;
   color: white;
 }
 
@@ -50,6 +50,7 @@ html {
   color: white;
   gap: 10px;
 
+
 }
 
 .hero-middle-section {
@@ -59,11 +60,18 @@ html {
 }
 .hero-img {
   padding: 10px;
-  width: 30vh;
+
+   object-fit: cover;
 }
 
 .hero-text {
   text-align: center;
+}
+
+.scores-btn {
+  border-radius: 15px;
+  width: 7.5vw;
+  padding: 2%;
 }
 
 .download {
@@ -89,7 +97,6 @@ html {
   padding-right: 1vw;
   flex-direction: column;
   justify-content: center;
-  width: 100vw;
 }
 .video {
   padding-left: 1vw;

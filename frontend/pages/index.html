@@ -12,8 +12,7 @@
     />
     <title>Solitaire Relax</title>
     <link rel="icon" type="image/x-icon" href="../assets/logo.png" />
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
-    <script src="../scripts/leaderboards.js"></script>
+    
   </head>
   <body>
     <div class="nav-container">
@@ -52,9 +51,15 @@
             ><img class="download" src="../assets/appstore.png"
           /></a>
         </div>
-        <a href="leaderboards.html">
-          <button>Leaderboards</button>
-        </a>
+        <div>
+          <a href="add.html">
+          <button class="scores-btn">Add Score</button>
+          </a>
+          <a href="leaderboards.html">
+          <button class="scores-btn">Leaderboards</button>
+          </a>
+        </div>
+        
       </div>
       <img class="hero-img" src="../assets/hero-pic-2.jpg" />
     </div>
@@ -111,5 +116,7 @@
         <a><img class="socials" src="../assets/twitter.png" /></a>
       </div>
     </div>
+    <script src="../scripts/axios.min.js  "></script>
+    <script src="../scripts/leaderboards.js"></script>
   </body>
 </html>

@@ -1,8 +1,7 @@
 <?php 
-header('Access-Control-Allow-Origin: *');
 include("connection.php");
 
-$sql = "SELECT * FROM scores ORDER BY score DESC LIMIT 5;";
+$sql = "SELECT * FROM scores ORDER BY score DESC LIMIT 5";
 $query = $mysql->prepare($sql);
 $query->execute();
 
