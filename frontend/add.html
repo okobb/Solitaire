@@ -16,27 +16,29 @@
   <body>
     <div class="main">
       <div class="nav-container">
-        <div class="logo-container">
-          <img class="logo" alt="logo" src="assets/logo.png" />
-          <p>Solitaire Relax</p>
-        </div>
+        <a href="index.html">
+          <div class="logo-container">
+            <img class="logo" alt="logo" src="assets/logo.png" />
+            <p>Solitaire Relax</p>
+          </div>
+        </a>
 
         <div class="link-container">
-          <p>How to play</p>
-          <p>Leaderboards</p>
-          <p>Contact us</p>
+          <a href="index.html#tutorial">How to play</a>
+          <a href="leaderboards.html">Leaderboards</a>
+          <a href="#footer">Contact us</a>
         </div>
       </div>
       <div class="add-container">
-        <div class ="user-name">
+        <div class="user-name">
           <label>Username: </label>
-          <input placeholder="Enter Username..." id = "username" />
+          <input placeholder="Enter Username..." id="username" />
         </div>
 
-        <button onclick="addScore();">Add User</button>
+        <button class="btn-style" onclick="addScore();">Add User</button>
       </div>
 
-      <div class="footer">
+      <div class="footer" id="footer">
         <p class="follow-us">Follow us!</p>
         <div class="socials-container">
           <a><img class="socials" src="assets/facebook.png" /></a>
