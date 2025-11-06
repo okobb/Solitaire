@@ -25,7 +25,7 @@ function showTopFive(scores) {
 
   scores.forEach(score => {
     res += `<tr><td> ${score.name}  </td>`; 
-    const dur = `${Math.floor(score.duration/60)}:${score.duration%60}`
+    const dur = `${Math.floor(score.duration/60)}:${String(score.duration%60).padStart(2,'0')}`
     res += `<td> ${score.score}  </td>`; 
     res += `<td> ${dur}  </td></tr>`; 
 
