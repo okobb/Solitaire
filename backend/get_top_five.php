@@ -1,5 +1,5 @@
 <?php 
-include("connection.php");
+include("connection/connection.php");
 
 $sql = "SELECT * FROM scores ORDER BY score DESC LIMIT 5";
 $query = $mysql->prepare($sql);

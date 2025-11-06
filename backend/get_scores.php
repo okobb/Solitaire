@@ -1,6 +1,6 @@
 <?php 
     header('Access-Control-Allow-Origin: *');
-include("connection.php");
+include("connection/connection.php");
 
 $sql = "SELECT * FROM scores";
 $query = $mysql->prepare($sql);
