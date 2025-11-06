@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../styles/index.css" />
+    <link rel="stylesheet" href="styles/index.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,13 +11,13 @@
       rel="stylesheet"
     />
     <title>Solitaire Relax</title>
-    <link rel="icon" type="image/x-icon" href="../assets/logo.png" />
+    <link rel="icon" type="image/x-icon" href="assets/logo.png" />
   </head>
   <body>
     <div class="main">
       <div class="nav-container">
         <div class="logo-container">
-          <img class="logo" alt="logo" src="../assets/logo.png" />
+          <img class="logo" alt="logo" src="assets/logo.png" />
           <p>Solitaire Relax</p>
         </div>
 
@@ -27,21 +27,26 @@
           <p>Contact us</p>
         </div>
       </div>
-      <div class="scores-container">
-        <table id="scores-leaderboards" class="scores"></table>
+      <div class="add-container">
+        <div class ="user-name">
+          <label>Username: </label>
+          <input placeholder="Enter Username..." id = "username" />
+        </div>
+
+        <button onclick="addScore();">Add User</button>
       </div>
 
       <div class="footer">
         <p class="follow-us">Follow us!</p>
         <div class="socials-container">
-          <a><img class="socials" src="../assets/facebook.png" /></a>
-          <a><img class="socials" src="../assets/instagram.png" /></a>
-          <a><img class="socials" src="../assets/youtube.png" /></a>
-          <a><img class="socials" src="../assets/twitter.png" /></a>
+          <a><img class="socials" src="assets/facebook.png" /></a>
+          <a><img class="socials" src="assets/instagram.png" /></a>
+          <a><img class="socials" src="assets/youtube.png" /></a>
+          <a><img class="socials" src="assets/twitter.png" /></a>
         </div>
       </div>
     </div>
-    <script src="../scripts/axios.min.js"></script>
-    <script src="../scripts/leaderboards.js"></script>
+    <script src="scripts/axios.min.js"></script>
+    <script src="scripts/add.js"></script>
   </body>
 </html>

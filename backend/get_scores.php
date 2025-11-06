@@ -1,5 +1,5 @@
 <?php 
-    header('Access-Control-Allow-Origin: *');
+ 
 include("connection/connection.php");
 
 $sql = "SELECT * FROM scores";
@@ -7,11 +7,12 @@ $query = $mysql->prepare($sql);
 $query->execute();
 
 $array = $query->get_result();
-$response = [];
+$response["success"] = true;
+$response["data"] = [];
 while($article = $array->fetch_assoc()){
-    $response[] = $article;
+    $response["data"][] = $article;
 }
 
-echo json_encode($response);
+echo json_encode($response);    
 
 ?>
