@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Solitaire Relax</title>
+    <link rel="icon" type="image/x-icon" href="assets/logo.png" />
+  </head>
+  <body>
+    <div class="main">
+      <div class="nav-container">
+        <div class="logo-container">
+          <img class="logo" alt="logo" src="assets/logo.png" />
+          <p>Solitaire Relax</p>
+        </div>
+
+        <div class="link-container">
+          <p>How to play</p>
+          <p>Leaderboards</p>
+          <p>Contact us</p>
+        </div>
+      </div>
+      <div class="add-container">
+        <div class ="user-name">
+          <label>Username: </label>
+          <input placeholder="Enter Username..." id = "username" />
+        </div>
+
+        <button onclick="addScore();">Add User</button>
+      </div>
+
+      <div class="footer">
+        <p class="follow-us">Follow us!</p>
+        <div class="socials-container">
+          <a><img class="socials" src="assets/facebook.png" /></a>
+          <a><img class="socials" src="assets/instagram.png" /></a>
+          <a><img class="socials" src="assets/youtube.png" /></a>
+          <a><img class="socials" src="assets/twitter.png" /></a>
+        </div>
+      </div>
+    </div>
+    <script src="scripts/axios.min.js"></script>
+    <script src="scripts/add.js"></script>
+  </body>
+</html>

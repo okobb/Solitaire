@@ -7,16 +7,21 @@ div {
   display: flex;
 }
 
-body {
+html {
   background-image: url("../assets/background.jpg");
   font-family: "Outfit", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  width: 100vw;
+  width: 99vw;
   color: white;
 }
 
+.main {
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
 /* Nav Bar */
 .logo-container {
   align-items: center;
@@ -44,6 +49,8 @@ body {
   align-items: center;
   color: white;
   gap: 10px;
+
+
 }
 
 .hero-middle-section {
@@ -53,11 +60,18 @@ body {
 }
 .hero-img {
   padding: 10px;
-  width: 30vh;
+
+   object-fit: cover;
 }
 
 .hero-text {
   text-align: center;
+}
+
+.scores-btn {
+  border-radius: 15px;
+  width: 7.5vw;
+  padding: 2%;
 }
 
 .download {
@@ -70,7 +84,10 @@ body {
 }
 
 /* Tutorial */
-
+.tutorial-container {
+  margin-top: 2vw;
+  margin-bottom: 2vw;
+}
 .tutorial-text {
   text-wrap: balance;
 }
@@ -80,7 +97,6 @@ body {
   padding-right: 1vw;
   flex-direction: column;
   justify-content: center;
-  width: 100vw;
 }
 .video {
   padding-left: 1vw;
@@ -93,7 +109,7 @@ video {
 /* Footer */
 
 .footer {
-    margin-top: 1vw;
+    margin-top: 2vw;
     flex-direction: column;
     gap: 1vw;
     margin-left: 1vw;
@@ -109,4 +125,34 @@ video {
 }
 .socials-container {
     gap: 1vw;
+}
+
+/* Leaderboards */
+
+.scores-text {
+  align-self: center;
+}
+
+.scores-container {
+  justify-content: center;
+  flex-direction: column;
+  margin: 2vh;
+}
+
+#scores,td,th {
+  border: 2px solid white;
+  text-align: center;
+  padding: 0.3vw;
+}
+
+/* Add User */
+
+.add-container {
+  flex-direction: column;
+  align-items: center;
+  gap:0.5rem;
+}
+
+.user-name {
+  gap : 0.5rem;
 }

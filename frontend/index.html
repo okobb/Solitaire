@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="../styles/index.css" />
+    <link rel="stylesheet" href="styles/index.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -11,12 +11,13 @@
       rel="stylesheet"
     />
     <title>Solitaire Relax</title>
-    <link rel="icon" type="image/x-icon" href="../assets/logo.png" />
+    <link rel="icon" type="image/x-icon" href="assets/logo.png" />
+    
   </head>
   <body>
     <div class="nav-container">
       <div class="logo-container">
-        <img class="logo" alt="logo" src="../assets/logo.png" />
+        <img class="logo" alt="logo" src="assets/logo.png" />
         <p>Solitaire Relax</p>
       </div>
 
@@ -27,7 +28,7 @@
       </div>
     </div>
     <div class="hero-section">
-      <img class="hero-img" src="../assets/hero-pic-1.jpg" />
+      <img class="hero-img" src="assets/hero-pic-1.jpg" />
       <div class="hero-middle-section">
         <p>Solitaire Relax</p>
         <p class="hero-text">
@@ -42,17 +43,27 @@
           <a
             href="https://play.google.com/store/apps/details?id=com.otium.solitaire.classic.card.game"
             target="_blank"
-            ><img class="download" src="../assets/googelplay.png"
+            ><img class="download" src="assets/googelplay.png"
           /></a>
           <a
             href="https://apps.apple.com/us/app/solitaire-relax-classic-card/id6449250749"
             target="_blank"
-            ><img class="download" src="../assets/appstore.png"
+            ><img class="download" src="assets/appstore.png"
           /></a>
         </div>
+        <div>
+          <a href="add.html">
+          <button class="scores-btn">Add Score</button>
+          </a>
+          <a href="leaderboards.html">
+          <button class="scores-btn">Leaderboards</button>
+          </a>
+        </div>
+        
       </div>
-      <img class="hero-img" src="../assets/hero-pic-2.jpg" />
+      <img class="hero-img" src="assets/hero-pic-2.jpg" />
     </div>
+    <hr class="line" />
     <div class="tutorial-container">
       <div class="tutorial-left">
         <p>How to play?</p>
@@ -85,19 +96,27 @@
       </div>
       <div class="video">
         <video controls>
-          <source src="../assets/How To Play Solitaire.mp4" type="video/mp4" />
+          <source src="assets/How To Play Solitaire.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
       </div>
     </div>
+    <hr class="line" />
+    <div class="scores-container">
+      <p class = "scores-text"> &#127942 Solitaire's Top 5 &#127942 </p>
+      <table id="scores-index" class="scores"></table>
+    </div>
+    <hr class="line" />
     <div class="footer">
-      <p class = "follow-us"> Follow us!</p>
-      <div class = "socials-container">
-        <a><img class="socials" src="../assets/facebook.png" /></a>
-        <a><img class="socials" src="../assets/instagram.png" /></a>
-        <a><img class="socials" src="../assets/youtube.png" /></a>
-        <a><img class="socials" src="../assets/twitter.png" /></a>
+      <p class="follow-us">Follow us!</p>
+      <div class="socials-container">
+        <a><img class="socials" src="assets/facebook.png" /></a>
+        <a><img class="socials" src="assets/instagram.png" /></a>
+        <a><img class="socials" src="assets/youtube.png" /></a>
+        <a><img class="socials" src="assets/twitter.png" /></a>
       </div>
     </div>
+    <script src="scripts/axios.min.js  "></script>
+    <script src="scripts/index.js"></script>
   </body>
 </html>
