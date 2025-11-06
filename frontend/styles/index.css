@@ -3,6 +3,10 @@
   margin: 0;
 }
 
+a {
+  text-decoration: none;
+  color: white;
+}
 div {
   display: flex;
 }
@@ -13,8 +17,12 @@ html {
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  width: 99vw;
-  color: white;
+  color: #FAF9F6;
+}
+
+hr {
+    border: 1px dashed;
+    margin: 1rem 0;
 }
 
 .main {
@@ -28,8 +36,9 @@ html {
 }
 .nav-container {
   justify-content: space-around;
-  border: 0.5rem solid #126e02;
+  border-bottom: 4px solid #DAA520;
   padding: 10px;
+  margin-bottom: 1rem;
   background-color: #126e02;
 }
 
@@ -49,38 +58,47 @@ html {
   align-items: center;
   color: white;
   gap: 10px;
-
-
+  width: 100%;          
+  overflow: hidden;     
 }
 
 .hero-middle-section {
   flex-direction: column;
   align-items: center;
   gap: 1vh;
-}
-.hero-img {
-  padding: 10px;
-
-   object-fit: cover;
+  flex: 2;              
 }
 
 .hero-text {
   text-align: center;
+  text-wrap: balance;
 }
 
-.scores-btn {
-  border-radius: 15px;
-  width: 7.5vw;
-  padding: 2%;
+.btn-container {
+  gap:1rem;
 }
+
+.btn-style {
+  border-radius: 15px;
+  justify-content: center;
+  padding: 0.8rem 1.6rem;
+  background-color :#DAA520;
+  font-weight: bold;
+  color : #1A1A1A;
+}
+
+.btn-style:hover {
+  background-color: #FFD700;
+  box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)}
 
 .download {
-  height: 5vh;
+  height: 3rem;
+  width: 9rem;
 }
 
 .download-btn-container
 {
-    gap: 2vw;
+    gap: 1rem;
 }
 
 /* Tutorial */
@@ -137,12 +155,33 @@ video {
   justify-content: center;
   flex-direction: column;
   margin: 2vh;
+  color: #FAF9F6;
+  border-collapse: collapse;
 }
 
-#scores,td,th {
-  border: 2px solid white;
+.tr:hover {
+  background-color: rgba(218, 165, 32, 0.2); /* Subtle gold tint when hovering over a row */
+    cursor: default;
+}
+
+.scores {
+  margin-top: 1rem;
+}
+th {
   text-align: center;
   padding: 0.3vw;
+  font-weight: bold;
+  border: 1px solid #DAA520;
+  padding: 12px 15px;
+  color: #1A1A1A;
+  background-color: #DAA520;
+}
+
+td {
+  padding: 10px 15px;
+  border: 1px solid #145a05;
+  text-align: center;
+  background-color: #145a05;
 }
 
 /* Add User */
@@ -156,3 +195,5 @@ video {
 .user-name {
   gap : 0.5rem;
 }
+
+
