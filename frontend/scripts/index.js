@@ -27,7 +27,7 @@ function showTopFive(scores) {
     res += `<tr><td> ${score.name}  </td>`; 
     const dur = `${Math.floor(score.duration/60)}:${score.duration%60}`
     res += `<td> ${score.score}  </td>`; 
-    res += `<td> ${dur}  </td></tr>`; 
+    res += `<td> ${score.duration}  </td></tr>`; 
 
   });
 
