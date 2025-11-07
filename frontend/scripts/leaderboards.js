@@ -19,7 +19,7 @@ async function getData() {
 function showData(scores) {
   let res = "";
 
-  res += "<tr> <th>name</th> <th>score</th> <th>duration</th> ";
+  res += "<tr> <th>Name</th> <th>Score</th> <th>Duration</th> ";
 
   scores.forEach((score) => {
     res += `<tr><td> ${score.username}  </td>`;

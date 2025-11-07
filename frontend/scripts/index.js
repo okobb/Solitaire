@@ -21,7 +21,7 @@ async function getData() {
 function showTopFive(scores) {
   let res = "";
 
-  res += "<tr> <th>name</th> <th>score</th> <th>duration</th> ";
+  res += "<tr> <th>Name</th> <th>Score</th> <th>Duration</th> ";
 
   scores.sort(function (score1, score2) {
     const score_check = score1 - score2;
@@ -34,7 +34,7 @@ function showTopFive(scores) {
   });
 
   scores.forEach(score => {
-    res += `<tr><td> ${score.name}  </td>`; 
+    res += `<tr><td> ${score.username}  </td>`; 
     const dur = `${Math.floor(score.duration/60)}:${String(score.duration%60).padStart(2,'0')}`
     res += `<td> ${score.score}  </td>`; 
     res += `<td> ${dur}  </td></tr>`; 
