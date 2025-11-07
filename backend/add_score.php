@@ -17,7 +17,7 @@ if(isset($data["name"]) && $data["name"] != ""){
 $score  = rand(500,2000);
 $duration = rand(300,900);
 
-$query = $mysql->prepare("INSERT INTO scores(name, score, duration) VALUES (?,?,?)");
+$query = $mysql->prepare("INSERT INTO scores(username, score, duration) VALUES (?,?,?)");
 $query->bind_param("sii", $name,$score,$duration);
 $query->execute();
 
