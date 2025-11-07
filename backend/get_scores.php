@@ -2,7 +2,7 @@
  
 include("connection/connection.php");
 
-$sql = "SELECT * FROM scores";
+$sql = "SELECT * FROM scores ORDER BY score DESC LIMIT 100";
 $query = $mysql->prepare($sql);
 $query->execute();
 
