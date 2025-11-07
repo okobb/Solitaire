@@ -23,6 +23,16 @@ function showTopFive(scores) {
 
   res += "<tr> <th>name</th> <th>score</th> <th>duration</th> ";
 
+  scores.sort(function (score1, score2) {
+    const score_check = score1 - score2;
+
+    if (score_check !== 0) {
+      return score_check;
+    } else {
+      return score1 - score2;
+    }
+  });
+
   scores.forEach(score => {
     res += `<tr><td> ${score.name}  </td>`; 
     const dur = `${Math.floor(score.duration/60)}:${String(score.duration%60).padStart(2,'0')}`
