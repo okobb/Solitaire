@@ -4,8 +4,8 @@ include("connection/connection.php");
 
 $data = json_decode(file_get_contents("php://input"), true);
 
-if(isset($data["name"]) && $data["name"] != ""){
-    $name = $data["name"];
+if(isset($data["username"]) && $data["username"] != ""){
+    $name = $data["username"];
 }else{
     $response = [];
     $response["success"] = false;
